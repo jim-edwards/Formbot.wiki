@@ -9,9 +9,11 @@
 ## Included Parts
 
   1. SSR (Solid State Relay)
+
   [[/TRex-2-Plus/images/TRex-2-Plus-Parts_SSR.jpg|SSR Image]]
 
   2. Thermistor and Driver
+
   [[/TRex-2-Plus/images/TRex-2-Plus-Parts_SSR_Driver.jpg|SSR Driver Image]]
 
 ## Additional Parts needed
@@ -30,7 +32,7 @@ The Keenovo controller will be used as an external display and wire block.  Pull
 
 [[/TRex-2-Plus/images/TRex-2-Plus-Instruction_KeenovoApart.jpg|Keenovo with cover removed]]
 
-You will probably want to trim a bit of the rubber away so the new 2 conductor wire will fit through, something like this:
+You will probably want to trim a bit of the rubber away so the new 2 conductor wire will fit through:
 
 [[/TRex-2-Plus/images/TRex-2-Plus-Instruction_KeenovoCase.jpg|Keenovo with wire added]]
 
