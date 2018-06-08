@@ -19,7 +19,7 @@ Manufacture URL: [Formbot T-Rex 2+](http://www.formbot3d.com/formbot-large-forma
 
 
 # Standard Guides
-    * [SSR Upgrade - Install Guide](T-Rex 2+ SSR Upgrade)
+    * [[SSR Upgrade - Install Guide|TRex-2-Plus-SSR-Upgrade]]
 
 # Advanced Guides
 Nothing yet
