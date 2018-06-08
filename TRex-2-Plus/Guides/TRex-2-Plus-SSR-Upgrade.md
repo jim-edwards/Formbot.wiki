@@ -9,7 +9,7 @@
 ## Included Parts
 
   1. SSR (Solid State Relay)
-  [[TRex-2-Plus/images/TRex-2-Plus-Parts_SSR.jpg|SSR Image]]
+  [[/TRex-2-Plus/images/TRex-2-Plus-Parts_SSR.jpg|SSR Image]]
 
   2. Thermistor and Driver
   [[TRex-2-Plus/images/TRex-2-Plus-Parts_SSR_Driver.jpg|SSR Driver Image]]
