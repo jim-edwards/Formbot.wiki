@@ -25,7 +25,8 @@ Manufacture URL: [Formbot T-Rex 2+](http://www.formbot3d.com/formbot-large-forma
 Nothing yet
 
 # Slicer profiles
-Nothing yet
+   [CURA](https://github.com/jim-edwards/Formbot/tree/master/T-Rex%202%2B/Slicer%20Profiles/CURA)
+   [Simplify 3D](https://github.com/jim-edwards/Formbot/tree/master/T-Rex%202%2B/Slicer%20Profiles/Simplify3D)
 
 # Printable parts
 Nothing yet
