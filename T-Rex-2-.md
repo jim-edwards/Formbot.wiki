@@ -2,7 +2,7 @@
 
 Manufacture URL: [Formbot T-Rex 2+](http://www.formbot3d.com/formbot-large-format-multifunction-3d-printer-t-rex-2-with-400x400x500mm-build-size_p0018.html)
 
-![Product Image](t-rex 2+ product.jpg)
+![Product Image](T-Rex 2+ product.jpg)
 
 ## Top Features:               
     * Independent Dual Extruder(IDEX)                             
@@ -19,7 +19,7 @@ Manufacture URL: [Formbot T-Rex 2+](http://www.formbot3d.com/formbot-large-forma
 
 
 # Standard Guides
-    * [SSR Upgrade - Install Guide](T-Rex 2+ SSR Upgrade)
+    * [SSR Upgrade - Install Guide](T-Rex-2+ SSR Upgrade.md)
 
 # Advanced Guides
 Nothing yet
