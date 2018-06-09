@@ -41,9 +41,7 @@ Nothing yet
 Firmware Source: [https://github.com/InsanityAutomation/Marlin/tree/TM_Trex](https://github.com/InsanityAutomation/Marlin/tree/TM_Trex)
 
 Firmware Releases
-| Link | Description |
-|:-----|:------------|
-|[FW w/SSR](https://github.com/jim-edwards/Formbot/tree/master/T-Rex%202%2B/Firmware%20Builds/SSR_8825%20700.hex)| Official firmware with SSR Bed control |
+* [FW w/SSR](https://github.com/jim-edwards/Formbot/tree/master/T-Rex%202%2B/Firmware%20Builds/SSR_8825%20700.hex) - Official firmware with SSR Bed control 
 
 # Custom G-Code Commands
 The following table documents non-standard G-Codes present in the default firmware.  Standard codes can be found here: [https://reprap.org/wiki/G-code](https://reprap.org/wiki/G-code).
