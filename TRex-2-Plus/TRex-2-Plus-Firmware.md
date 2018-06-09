@@ -16,7 +16,7 @@ There are several ways to load firmware, the official documentaion can be found 
 ## Load using OctoPi
 There is a neat plugin for octopi, found here: https://plugins.octoprint.org/plugins/firmwareupdater/.  Use avrdude set for an atmega3560 using the "wiring" programmer.
 
-[[/TRex-2-Plus/images/TRex-2-Plus/TRex-2-Plus_avrdude-settings.png|AVRDude Configuration]]
+[[/TRex-2-Plus/images/TRex-2-Plus_avrdude-settings.png|AVRDude Configuration]]
 
 # Building from source
 
