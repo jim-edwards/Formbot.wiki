@@ -41,13 +41,14 @@ Nothing yet
   [[Firmware Building/Loading|TRex-2-Plus-Firmware]]
 
 # Custom G-Code Commands
-The following table documents non-standard G-Codes present in the default firmware.  Standard codes can be found here: [https://reprap.org/wiki/G-code](https://reprap.org/wiki/G-code).
+The following table documents non-standard G-Codes present in the stock firmware.  Standard codes can be found here: [https://reprap.org/wiki/G-code](https://reprap.org/wiki/G-code).
 
 | COMMAND | Description |
 | :------- |:--------|
-| M605 S2 R<offset> X<delta> | Turn on Duplicate printing mode, where<offset> is the heat increase for the right extruder and <delta> is the distance between the extruders |
-| M224 | LEDs OFF |
-| M225 | LEDs ON |
+| M224 | LEDs OFF (modern firmware uses standard M355 S0) |
+| M225 | LEDs ON (modern firmware uses standard M355 S1) |
+| M3 | Laser ON (matches standard firmware for FAN_AS_LASER) |
+| M5 | Laser OFF (matches standard firmware for FAN_AS_LASER) |
 
 # Useful external links
 https://github.com/ManiacalLabs/3DPrinterData/tree/master/FormBot_T-Rex_2%2B
