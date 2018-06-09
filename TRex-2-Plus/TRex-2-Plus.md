@@ -17,6 +17,11 @@ Manufacture URL: [Formbot T-Rex 2+](http://www.formbot3d.com/formbot-large-forma
     * High-temp. Extruder (Optional)
     * Laser Engraver (Optional)
 
+## Main-board details
+  * Stock Firmware: Marlin
+  * CPU: ATmega2560
+  * Board: Custom, based on [MKS GEN](https://reprap.org/wiki/MKS_GEN)
+
 # Recommended Print temperatures
 | Plastic  |Extruder | Bed     |
 | :------- |--------:| -------:|
