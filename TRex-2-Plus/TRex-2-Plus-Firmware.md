@@ -1,16 +1,18 @@
 # Available builds
 
-* Official FW w/SSR:  [FW w/SSR](https://github.com/jim-edwards/Formbot/tree/master/T-Rex%202%2B/Firmware%20Builds/SSR_8825%20700.hex)
+* Official FW
+    * [FW w/SSR](https://github.com/jim-edwards/Formbot/tree/master/T-Rex%202%2B/Firmware%20Builds/SSR_8825%20700.hex)
 
 # Available sources
+* Stock Source: [https://github.com/jim-edwards/Marlin/tree/formbot_trex_2plus](https://github.com/jim-edwards/Marlin/tree/formbot_trex_2plus)
 
 * Insanity Automation Source: [https://github.com/InsanityAutomation/Marlin/tree/TM_Trex](https://github.com/InsanityAutomation/Marlin/tree/TM_Trex)
 
 # Loading firmware
-There are several ways to load firmware, the official documentaion can be found here: [http://marlinfw.org/docs/basics/install_arduino.html#upload](http://marlinfw.org/docs/basics/install_arduino.html#upload)
+There are several ways to load firmware, the official documentation can be found here: [http://marlinfw.org/docs/basics/install_arduino.html#upload](http://marlinfw.org/docs/basics/install_arduino.html#upload).
 
 ```diff
-- Uploading the firmware should also go along with a factory reset, you will loose your EEPROM settings (bed level and Z offset), don't forget to reapply them
+- Uploading the firmware should also go along with a factory reset, you will loose your EEPROM settings (bed level and Z offset), don't forget to reapply them.
 ```
 
 ## Load using OctoPi
