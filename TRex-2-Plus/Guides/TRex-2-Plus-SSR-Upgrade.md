@@ -54,6 +54,11 @@ Strip the 2 conductor wire and connect it into the AC/Mains terminals (labeled L
 
 Connect the low current (red and black wires) from the thermistor driver to the DC side of the SSR.  These ARE polarity sensitive so make sure to connect them in the correct order.  The red/+ wire should be connected to A1 and the black/- wire should be connected to A2.
 
+```diff
+- Several users are reporting that the Red/Black wires are reversed
+- (Red is Ground, Black is +5v).
+```
+
 [[/TRex-2-Plus/images/TRex-2-Plus-Instruction_DriverWire.png|Wire in SSR]]
 
 ### STEP 4 - Mount to the 3D printer
