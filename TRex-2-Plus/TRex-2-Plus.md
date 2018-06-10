@@ -30,8 +30,11 @@ Manufacture URL: [Formbot T-Rex 2+](http://www.formbot3d.com/formbot-large-forma
 
 # Standard Guides
   [[Install Guide: SSR Upgrade|TRex-2-Plus-SSR-Upgrade]]
+
   [Manual: Installation](https://github.com/jim-edwards/Formbot/tree/master/T-Rex%202%2B/Official_SD/3D%20Printing)
+
   [Manual: Keenovo Controller](https://github.com/jim-edwards/Formbot/blob/master/T-Rex%202%2B/Official_SD/Manual%20of%20Dual%20Zone%20Heating%20Pad.pdf)
+
 
 # Advanced Guides
 Nothing yet
