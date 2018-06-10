@@ -40,7 +40,35 @@ Nothing yet
    [Simplify 3D](https://github.com/jim-edwards/Formbot/tree/master/T-Rex%202%2B/Slicer%20Profiles/Simplify3D)
 
 # Printable parts
-Nothing yet
+   * Stock replacement parts
+
+   * Modified replacement parts
+       * [Motor mount/tensioner](https://www.thingiverse.com/thing:2790968)
+       * [80mm Fan control cover](https://www.thingiverse.com/thing:2663508)
+       * [Drip bucket](https://www.thingiverse.com/thing:2663490)
+
+   * Keenovo controller mounts
+       * [4040 Side mount](https://www.thingiverse.com/thing:2761337)
+       * [Replacement case](https://www.thingiverse.com/thing:1752216)
+
+   * Spool holders
+       * [Wire Guide](https://www.thingiverse.com/thing:2746793)
+       * [Side Spool Holder](https://www.thingiverse.com/thing:2416084)
+       * [Rod Spool Holder](https://www.thingiverse.com/thing:2596756)
+       * [Roller Spool Holder](https://www.thingiverse.com/thing:2863677)
+
+   * Heated bed
+       * [Holders](https://www.thingiverse.com/thing:2259638)
+       * [Cable Tray](https://www.thingiverse.com/thing:2596535)
+
+   * Print heads
+       * [E3Dv6 Mount](https://www.thingiverse.com/thing:2345578)
+       * [Cooling Nozzle](https://www.thingiverse.com/thing:2799947)
+       * [Bowden Adapter](https://www.thingiverse.com/thing:2526360)
+   
+   * Misc
+       * [Tool holder](https://www.thingiverse.com/thing:2810392)
+       * [Dial caliper mount](https://www.thingiverse.com/thing:2820024)
 
 # Firmware
   [[Firmware Building/Loading|TRex-2-Plus-Firmware]]
@@ -50,8 +78,8 @@ The following table documents non-standard G-Codes present in the stock firmware
 
 | COMMAND | Description |
 | :------- |:--------|
-| M224 | LEDs OFF (modern firmware uses standard M355 S0) |
-| M225 | LEDs ON (modern firmware uses standard M355 S1) |
+| M224 | LEDs OFF (CONFLICT WARNING! modern/standard firmware uses standard M355 S0) |
+| M225 | LEDs ON (CONFLICT WARNING! modern/standard firmware uses standard M355 S1) |
 | M3 | Laser ON (matches standard firmware for FAN_AS_LASER) |
 | M5 | Laser OFF (matches standard firmware for FAN_AS_LASER) |
 
